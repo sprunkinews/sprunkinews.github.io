@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "TurboWarp Editor — локальная Electron-версия",
   "main": "main.js",
-  "author": "you",
+  "author": "deizdu-3",
   "license": "MIT",
   "scripts": {
     "start": "electron .",
